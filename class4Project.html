@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // Function to calculate sum using arguments object
+            function sumNumbers() {
+                let total = 0;
+                for (let i = 0; i < arguments.length; i++) {
+                    total += arguments[i];
+                }
+                return total;
+            }
+
+            // Function with default parameter for angle (in degrees)
+            function printTrigonometry(angle = 0) {
+                // Convert degrees to radians
+                let radians = angle * (Math.PI / 180);
+
+                document.write("Angle:", angle, "degrees" + "<br>");
+                document.write("Sin:", Math.sin(radians) + "<br>");
+                document.write("Cos:", Math.cos(radians) + "<br>");
+                document.write("Tan:", Math.tan(radians) + "<br>");
+            }
+
+            // Calling the sum function 
+            document.write("Sum:", sumNumbers(10, 20,  40) + "<br>");
+
+            // Calling trigonometric function
+            printTrigonometry(45);   // With argument
+            printTrigonometry();     // Uses default value (0 degrees)
+
+
+    </script>
+</body>
+</html>
+
+
+
+

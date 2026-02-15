@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var person = {
+           name : "Jack",
+           age: 25,
+           fav_color: "Teal, orange, green",
+           city: "Mumbai"
+        };
+
+        //document.write(person.name + " is " + person.age + " years old. ")
+
+        // Math Object - in -build 
+        // method 
+
+        // var x = Math.abs(25.098)
+        // document.write(x + "<br>")
+
+        // var y = Math.asin(1)
+        // document.write(y + "<br>")
+
+        // var z = Math.atan(.5)
+        // document.write(z + "<br>")
+
+        // var a = Math.acos(-1)
+        // document.write(a)
+        
+        function findMax(){
+           var max = 0
+            for (var i = 0; i < arguments.length; i++) {
+                if (arguments[i] > max) {
+                    max = arguments[i]
+                }
+            }
+            return max;
+        }
+
+        document.write(findMax(7, 8, 3, 88, 23, 333, 66, 999, 1093))
+
+    </script>
+</body>
+</html>
