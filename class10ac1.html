@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var x = 78
+        var y = 20
+
+        document.write(x + y)
+        document.write("<br>")
+        document.write(String(x) + String(y))
+        document.write("<br>")
+
+        //Arrow function 
+        const add = (a,b) => a+b;
+
+        document.write(add(10,5) + "<br>")
+
+        // Error handling 
+        
+        try{
+           add1("Welcome to Codingal ...")
+        }
+        catch(err){
+            let x = err.name + err.message
+            document.write(x)
+        }
+    </script>
+</body>
+</html>

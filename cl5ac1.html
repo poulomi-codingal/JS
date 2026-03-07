@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javacsript - Array, Call stack</h1>
+    <script>
+        //decalare array and print any one of the element from the array .. 
+        var colors = ["red", "yellow", "blue", "black", "white", "grey"];
+
+        document.write(colors[2])
+        document.write("<br>")
+        document.write(colors)
+        document.write("<br>")
+
+        document.write(colors.join("//**//"))
+        document.write("<br>")
+
+        document.write(colors.pop())
+        document.write("<br>")
+
+        document.write(colors)
+        document.write("<br>")
+        document.write(colors.length)
+        document.write("<br>")
+        document.write(colors)
+        document.write("<br>")
+
+        //push method returns the new array length .. 
+
+        document.write(colors.push("Teal"))
+        document.write("<br>")
+        document.write(colors)
+        document.write("<br>")
+
+        document.write(colors.shift())
+        document.write("<br>")
+        document.write(colors)
+
+        document.write("<br>")
+        document.write(colors.unshift("Green"))
+        document.write("<br>")
+        document.write(colors)
+
+        var cars = ["Nexa", "Honda", "BMW", "TATA", "Ferrari"]
+
+        //concat both the array 
+
+        var new_array = colors.concat(cars)
+
+        document.write(new_array)
+
+    </script>
+</body>
+</html>

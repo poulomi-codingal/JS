@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Car{
+          constructor(brand){
+            this.brand = brand;
+
+          }
+          present(){
+            return "I am present in the maket : " + this.brand;
+          }
+        }
+
+        class Model extends Car{
+            constructor(brand,mod){
+                super(brand);
+                this.model = mod;
+
+            }
+            show(){
+                return this.present() + ". My model is " + this.model;
+            }
+          }
+
+        obj1 = new Model("Honda", "Jazz")
+        document.write(obj1.show())
+          
+    </script>
+</body>
+</html>

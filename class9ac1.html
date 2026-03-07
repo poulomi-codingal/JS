@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Soring in Array</h1>
+    <button onclick="asc()">Acesending order</button>
+    <button onclick="dec()">Decendending Order</button>
+    <p id="result"></p>
+    <script>
+        //sort() reverse()
+
+        var number = [6,88, 33,4,45, 21,12,7,99,31]; 
+
+        document.getElementById("result").innerHTML = number;
+        
+
+        function asc(){
+            number.sort(function(a,b){
+                return a-b;
+            });
+            document.getElementById("result").innerHTML = number;
+        }
+
+        function dec(){
+            number.sort(function(a,b){
+                return b-a;
+            });
+            document.getElementById("result").innerHTML = number;
+        }
+    </script>
+</body>
+</html>

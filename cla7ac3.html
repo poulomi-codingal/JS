@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student{
+            constructor(name){
+                this.name = name;
+            }
+        static bye(){
+            return "Goodbye";
+        }
+        static hello(x){
+            return "Welcome to codingal, " + x.name ;
+        }
+        hi(){
+            return "Welcome back!!!" + this.name;
+        }
+        }
+        obj1 = new Student("Rahul");
+        document.write(Student.hello(obj1))
+        document.write("<br>")
+        document.write(obj1.hi())
+        document.write("<br>")
+        document.write(Student.bye())
+        
+    </script>
+</body>
+</html>

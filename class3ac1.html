@@ -14,14 +14,19 @@
         document.write(name.toLowerCase());
         document.write("<br>");
         document.write("name : " + name.startsWith('u'))
-        document.write("<br>");
+        
 
         // Regular Expression 
 
         var str1 = "I love coding";
         var str2 = new RegExp("coding");
         var result = str2.test(str1);
+        document.write("<br>");
         document.write(result);
+        document.write("<br>");
+
+        let a = str1.replace(/coding/i, "Swimming")
+        document.write(a);
     </script>
 </body>
 </html>

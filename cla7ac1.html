@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student{
+            constructor(name, age){
+                this.name = name;
+                this.age = age;
+
+            }
+            age_calculation(){
+                let date = new Date();
+                return date.getFullYear() - this.age;
+            }
+        }
+
+        const student1 = new Student("Rahul", 20);
+        document.write("My name is " + student1.name +".I am "+  student1.age + " years old.")
+        document.write("<br>")
+
+        const student2 = new Student("Raymond", 2020)
+
+        document.write("My name is " + student2.name + ".I am " + student2.age_calculation() + " years old.")
+    </script>
+</body>
+</html>

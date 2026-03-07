@@ -10,12 +10,30 @@
         var text = " ";
         var i = 0;
 
-        while( i < 10){
-            text = text + i;
+        while( i <= 20){
+            text = text + i + "<br>";
             i++;
 
         }
-        document.write(text)
+       //document.write(text)
+       //block scope
+
+        {
+            var x = 10
+        }
+        document.write(x + "<br>")
+        
+        {
+            let b = 8     
+        }
+        document.write(b + "<br>")
+        
+        {
+            const c = 9
+        }
+        document.write(c + "<br>")
+
+
     </script>
 </body>
 </html>
