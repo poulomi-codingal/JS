@@ -10,13 +10,23 @@
     <button onclick="asc()">Acesending order</button>
     <button onclick="dec()">Decendending Order</button>
     <p id="result"></p>
+    <p id="result1"></p>
+    <p id="result2"></p>
+    <h1 id="color"></h1>
+    <h1 id="color2"></h1>
     <script>
         //sort() reverse()
+
+        var colors = ["red","orange", "blue", "white", "sky", "yellow", "black", "pink" ]
+        document.getElementById("color").innerHTML = colors.sort();
+        document.getElementById("color2").innerHTML = colors.reverse();
+
 
         var number = [6,88, 33,4,45, 21,12,7,99,31]; 
 
         document.getElementById("result").innerHTML = number;
-        
+
+        document.getElementById("result1").innerHTML = number.sort();
 
         function asc(){
             number.sort(function(a,b){

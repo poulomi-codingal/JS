@@ -7,37 +7,85 @@
 </head>
 <body>
     <script>
-        var x = 78
+        var x = 78.05
         var y = 20
         var name = "Poulomi"
+        var color = ["red", "orange", "white", "black"];
+        var person = {name : "Rohan", 
+                    age : 12,
+                    school : "ABC"
+        }
+        var isTeacher = true
+        var abc;
+        var zx = null; 
 
+        document.write(typeof (x))
+        document.write("<br>")
+        document.write(typeof (y))
+        document.write("<br>")
+        document.write(typeof (name))
+        document.write("<br>")
+        document.write(typeof (color))
+        document.write("<br>")
+        document.write(typeof (person))
+        document.write("<br>")
+        document.write(typeof (isTeacher))
+        document.write("<br>")
+        document.write(typeof (abc))
+        document.write("<br>")
+        document.write(typeof(zx))
+        document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
+
+        
         document.write(x + y)
         document.write("<br>")
         x = String(x)
         y = String(y)
         document.write(String(x) + String(y))
         document.write("<br>")
-        document.write(typeof(x))
         document.write("<br>")
-        document.write(typeof(y))
         document.write("<br>")
+
+        var num1 = 67
+        
+        document.write(typeof(num1.toString()))
+        document.write("<br>")
+        document.write("<br>")
+
+        var num2 = 12345678
+        document.write(num2.toLocaleString("en-IN"))
+
+        document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
+
 
         var a = 10
         var b = 20
 
         document.write(a.toString() + b.toString())
         document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
 
         //Regular Expression 
 
-        var str1 = "I love coding"
-        var str2 = new RegExp("codingggg")
-        var result = str2.test(str1)
-        document.write(result)
+        
+
+
+        document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
+        document.write("<br>")
         document.write("<br>")
 
 
         //Arrow function 
+        
+
         const add = (a,b) => a+b;
 
         document.write(add(10,5) + "<br>")

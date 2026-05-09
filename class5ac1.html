@@ -7,11 +7,41 @@
 </head>
 <body>
     <script>
-        var colors = ["blue", "white", "black"];
+        //declaration of array 
+        var colors = ["blue", "white", "black","yellow", "orange", "brown", "pink", "purple"];
         document.write(colors + "<br>")
 
-        colors.join("**")
-        document.write(colors)
+        //Array Methods
+        document.write(colors[0] + "<br>") // first element
+        document.write(colors[4] + "<br>")  // last element
+        document.write(colors.length + "<br>") // length 
+        document.write(colors[7] + "<br>") // last element 
+        document.write("<br>")
+
+
+
+        document.write(colors.pop() + "<br>")
+        document.write(colors.length + "<br>")
+        document.write(colors + "<br>")
+        document.write(colors.join(" || ")+"<br>")
+        document.write(colors.push("teal") +"<br>")
+        document.write(colors + "<br>")
+        document.write(colors.shift() +"<br>")
+        document.write(colors + "<br>")
+        document.write(colors.sort() + "<br>")
+        
+
+
+        //extra
+        document.write(colors.reverse() + "<br>")
+        document.write(colors.sort() + "<br>")
+       
+    
+        var num = [5,99,76,234, 76,87,31,654]
+        document.write(num.sort())
+
+
+
 
         
     </script>

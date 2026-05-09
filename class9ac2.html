@@ -8,8 +8,13 @@
 <body>
     <h1 id="id2"></h1>
     <p id="id1"></p>
+    <p id="id3"></p>
+    <p id="id4"></p>
+    <p id="id5"></p>
+    
+    
     <script>
-        var num = [4,6,22];
+        var num = [4,6,22,11,3,5];
         document.getElementById("id2").innerHTML = num
 
         function f1(number){
@@ -18,6 +23,16 @@
         }
         var new_num = num.map(f1);
         document.getElementById("id1").innerHTML = new_num;
+
+        var new_num2 = num.map(number => number * 2);
+        document.getElementById("id3").innerHTML = new_num2;
+
+        var sorted_array = num.sort((a,b) => a-b);
+        document.getElementById("id4").innerHTML = sorted_array;
+        document.getElementById("id5").innerHTML = sorted_array.reverse()
+
+
+    
 
     </script>
 </body>
